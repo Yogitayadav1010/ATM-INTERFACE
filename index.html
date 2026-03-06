@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium ATM Interface</title>
+    <meta name="description"
+        content="A premium, interactive ATM interface with check balance, deposit, and withdraw functionalities.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="atm-container">
+        <!-- Decoration Elements -->
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+
+        <div class="atm-machine">
+            <!-- Screen Area -->
+            <div class="atm-screen-container">
+                <div class="atm-screen">
+                    <div class="screen-header">
+                        <span class="bank-name"><i class="ph ph-bank"></i> HDFC Bank</span>
+                        <span class="time" id="screen-time">12:00 PM</span>
+                    </div>
+
+                    <div class="screen-content" id="screen-content">
+                        <!-- Dynamic Content will be injected here -->
+                        <div class="welcome-screen">
+                            <h2>Welcome back, USER!</h2>
+                            <p>Please select a transaction</p>
+                            <div class="quick-actions-hint">
+                                <i class="ph ph-arrow-down-bold"></i>
+                                <span>Use buttons below</span>
+                                <i class="ph ph-arrow-down-bold"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notification Area -->
+                    <div class="notification-area" id="notification-area"></div>
+                </div>
+            </div>
+
+            <!-- Interaction Panel -->
+            <div class="atm-panel">
+
+                <div class="panel-section inputs-section">
+                    <div class="input-group">
+                        <label for="amount-input">Amount (₹)</label>
+                        <div class="input-wrapper">
+                            <i class="ph ph-currency-inr"></i>
+                            <input type="number" id="amount-input" placeholder="0.00" min="0" step="0.01">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-section actions-section">
+                    <div class="action-grid">
+                        <button class="action-btn btn-balance" id="btn-balance">
+                            <i class="ph ph-wallet"></i>
+                            <span>Check Balance</span>
+                        </button>
+                        <button class="action-btn btn-deposit" id="btn-deposit">
+                            <i class="ph ph-arrow-circle-down"></i>
+                            <span>Deposit</span>
+                        </button>
+                        <button class="action-btn btn-withdraw" id="btn-withdraw">
+                            <i class="ph ph-arrow-circle-up"></i>
+                            <span>Withdraw</span>
+                        </button>
+                        <button class="action-btn btn-clear" id="btn-clear">
+                            <i class="ph ph-x-circle"></i>
+                            <span>Clear / Exit</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="atm-footer">
+                <div class="card-slot">
+                    <div class="slot-light"></div>
+                </div>
+                <div class="cash-slot">
+                    <div class="slot-light red"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
